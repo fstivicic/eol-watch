@@ -1,4 +1,4 @@
-EOL Watch, 2026-11-30 07:07 UTC
+EOL Watch, 2026-12-01 07:12 UTC
 ==================================================
 
 [CRITICAL] Next.js 14, 13
@@ -37,7 +37,7 @@ EOL Watch, 2026-11-30 07:07 UTC
   Next.js: Denial of Service in App Router using Server Actions
   CVE-2026-64641  range >= 13.0.0, < 15.5.21  fixed in 15.5.21
 
-[HIGH] Django 4.2, 5.1, 5.0, 3.2, 4.1
+[HIGH] Django 4.2, 5.1, 5.0, 3.2
   Django GeoDjango spatial lookups allow file writes and outbound requests through GDAL raster parsing
   CVE-2026-15307  range < 5.2.17  fixed in 5.2.17
 

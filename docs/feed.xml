@@ -3,7 +3,7 @@
 <title>EOL Watch</title>
 <link>https://fstivicic.github.io/eol-watch/</link>
 <description>Security advisories landing on end-of-life branches with no fix shipped for the dead line. Candidates, not confirmed exposures.</description>
-<lastBuildDate>Mon, 30 Nov 2026 07:07:48 +0000</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 07:12:25 +0000</lastBuildDate>
 <item>
 <title>CRITICAL: Next.js 14, 13</title>
 <link>https://github.com/advisories/GHSA-2xp9-vwfh-vxw4</link>
@@ -59,10 +59,10 @@
 <description>Next.js: Denial of Service in App Router using Server Actions Affected range &gt;= 13.0.0, &lt; 15.5.21, fixed in 15.5.21, nothing shipped for 14, 13.</description>
 </item>
 <item>
-<title>HIGH: Django 4.2, 5.1, 5.0, 3.2, 4.1</title>
+<title>HIGH: Django 4.2, 5.1, 5.0, 3.2</title>
 <link>https://github.com/advisories/GHSA-wvqv-fj8w-qmhm</link>
 <guid isPermaLink='false'>GHSA-wvqv-fj8w-qmhm</guid>
-<description>Django GeoDjango spatial lookups allow file writes and outbound requests through GDAL raster parsing Affected range &lt; 5.2.17, fixed in 5.2.17, nothing shipped for 4.2, 5.1, 5.0, 3.2, 4.1.</description>
+<description>Django GeoDjango spatial lookups allow file writes and outbound requests through GDAL raster parsing Affected range &lt; 5.2.17, fixed in 5.2.17, nothing shipped for 4.2, 5.1, 5.0, 3.2.</description>
 </item>
 <item>
 <title>HIGH: Next.js 14, 13</title>
