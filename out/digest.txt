@@ -1,4 +1,4 @@
-EOL Watch, 2026-12-01 07:12 UTC
+EOL Watch, 2026-12-02 07:11 UTC
 ==================================================
 
 [CRITICAL] Next.js 14, 13
@@ -53,6 +53,10 @@ EOL Watch, 2026-12-01 07:12 UTC
   Symfony: ReDoS in HeaderUtils::split() Reachable Through the Cache-Control Request Header
   CVE-2026-108082  range >= 6.0.1, < 6.4.46  fixed in 6.4.46
 
+[HIGH] Symfony 8.0, 7.3, 7.2, 7.1, 7.0, 6.3
+  Duplicate Advisory: ScopingHttpClient Sends the Credentials of Its Default Scope to Other Origins Through Network-Path R
+  GHSA-wgw5-9p87-vhvp  range >= 6.0.0, < 6.4.50  fixed in 6.4.50
+
 [HIGH] SilverStripe 6.1, 6.0
   Silverstripe Framework: RCE via i18nTextCollectorTask writer parameter
   CVE-2026-91115  range >= 6.0.0, < 6.2.13  fixed in 6.2.13
@@ -60,6 +64,18 @@ EOL Watch, 2026-12-01 07:12 UTC
 [HIGH] Contao 5.6, 5.5, 5.4, 5.2
   contao/core-bundle: Non-admin users can self-grant permissions that implicitly make them administrators
   CVE-2026-104883  range >= 5.0.0, < 5.3.50  fixed in 5.3.50
+
+[HIGH] Symfony 8.0, 7.3, 7.2, 7.1, 7.0, 6.3
+  Symfony: X509Authenticator and X509AuthenticationListener Read Escaped RFC 2253 Commas and Bare Slashes Inside a DN Valu
+  CVE-2026-118513  range >= 6.0.0, < 6.4.50  fixed in 6.4.50
+
+[HIGH] Symfony 8.0, 7.3, 7.2, 7.1, 7.0, 6.3
+  Symfony: ScopingHttpClient Sends the Credentials of Its Default Scope to Other Origins Through Network-Path References
+  CVE-2026-121971  range >= 6.0.0, < 6.4.50  fixed in 6.4.50
+
+[HIGH] Symfony 8.0, 7.3, 7.2, 7.1, 7.0, 6.3
+  Symfony: The Serializer Builds UploadedFile Objects From Request Data, Letting a Client Point an Upload at Any Server Fi
+  CVE-2026-118515  range >= 6.0.0, < 6.4.50  fixed in 6.4.50
 
 Candidates, not confirmed exposures.
 https://fstivicic.github.io/eol-watch/

@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-01 07:12 UTC",
+  "generated": "2026-12-02 07:11 UTC",
   "source": "https://github.com/fstivicic/eol-watch",
   "note": "Candidates, not confirmed exposures. A version range is not proof that vulnerable code exists in an EOL branch. Each entry needs the fix read and the construct located before it can be called real.",
-  "count": 15,
+  "count": 19,
   "exposures": [
     {
       "ghsa": "GHSA-2xp9-vwfh-vxw4",
@@ -19,13 +19,13 @@
         {
           "line": "14",
           "eol_since": "2025-10-26",
-          "days_dead": 401,
+          "days_dead": 402,
           "last_release": "14.2.35"
         },
         {
           "line": "13",
           "eol_since": "2024-12-21",
-          "days_dead": 710,
+          "days_dead": 711,
           "last_release": "13.5.11"
         }
       ]
@@ -45,13 +45,13 @@
         {
           "line": "14",
           "eol_since": "2025-10-26",
-          "days_dead": 401,
+          "days_dead": 402,
           "last_release": "14.2.35"
         },
         {
           "line": "13",
           "eol_since": "2024-12-21",
-          "days_dead": 710,
+          "days_dead": 711,
           "last_release": "13.5.11"
         }
       ]
@@ -71,13 +71,13 @@
         {
           "line": "14",
           "eol_since": "2025-10-26",
-          "days_dead": 401,
+          "days_dead": 402,
           "last_release": "14.2.35"
         },
         {
           "line": "13",
           "eol_since": "2024-12-21",
-          "days_dead": 710,
+          "days_dead": 711,
           "last_release": "13.5.11"
         }
       ]
@@ -97,7 +97,7 @@
         {
           "line": "9",
           "eol_since": "2024-02-06",
-          "days_dead": 1029,
+          "days_dead": 1030,
           "last_release": "9.52.24"
         }
       ]
@@ -117,31 +117,31 @@
         {
           "line": "7.3",
           "eol_since": "2026-01-31",
-          "days_dead": 304,
+          "days_dead": 305,
           "last_release": "7.3.11"
         },
         {
           "line": "7.2",
           "eol_since": "2025-07-31",
-          "days_dead": 488,
+          "days_dead": 489,
           "last_release": "7.2.9"
         },
         {
           "line": "7.1",
           "eol_since": "2025-01-31",
-          "days_dead": 669,
+          "days_dead": 670,
           "last_release": "7.1.11"
         },
         {
           "line": "7.0",
           "eol_since": "2024-07-31",
-          "days_dead": 853,
+          "days_dead": 854,
           "last_release": "7.0.10"
         },
         {
           "line": "6.3",
           "eol_since": "2024-01-31",
-          "days_dead": 1035,
+          "days_dead": 1036,
           "last_release": "6.3.12"
         }
       ]
@@ -161,19 +161,19 @@
         {
           "line": "11",
           "eol_since": "2026-03-12",
-          "days_dead": 264,
+          "days_dead": 265,
           "last_release": "11.57.2"
         },
         {
           "line": "10",
           "eol_since": "2025-02-04",
-          "days_dead": 665,
+          "days_dead": 666,
           "last_release": "10.50.5"
         },
         {
           "line": "9",
           "eol_since": "2024-02-06",
-          "days_dead": 1029,
+          "days_dead": 1030,
           "last_release": "9.52.24"
         }
       ]
@@ -193,7 +193,7 @@
         {
           "line": "14",
           "eol_since": "2025-10-26",
-          "days_dead": 401,
+          "days_dead": 402,
           "last_release": "14.2.35"
         }
       ]
@@ -213,13 +213,13 @@
         {
           "line": "14",
           "eol_since": "2025-10-26",
-          "days_dead": 401,
+          "days_dead": 402,
           "last_release": "14.2.35"
         },
         {
           "line": "13",
           "eol_since": "2024-12-21",
-          "days_dead": 710,
+          "days_dead": 711,
           "last_release": "13.5.11"
         }
       ]
@@ -239,13 +239,13 @@
         {
           "line": "14",
           "eol_since": "2025-10-26",
-          "days_dead": 401,
+          "days_dead": 402,
           "last_release": "14.2.35"
         },
         {
           "line": "13",
           "eol_since": "2024-12-21",
-          "days_dead": 710,
+          "days_dead": 711,
           "last_release": "13.5.11"
         }
       ]
@@ -265,25 +265,25 @@
         {
           "line": "4.2",
           "eol_since": "2026-04-07",
-          "days_dead": 238,
+          "days_dead": 239,
           "last_release": "4.2.30"
         },
         {
           "line": "5.1",
           "eol_since": "2025-12-03",
-          "days_dead": 363,
+          "days_dead": 364,
           "last_release": "5.1.15"
         },
         {
           "line": "5.0",
           "eol_since": "2025-04-02",
-          "days_dead": 608,
+          "days_dead": 609,
           "last_release": "5.0.14"
         },
         {
           "line": "3.2",
           "eol_since": "2024-04-01",
-          "days_dead": 974,
+          "days_dead": 975,
           "last_release": "3.2.25"
         }
       ]
@@ -303,13 +303,13 @@
         {
           "line": "14",
           "eol_since": "2025-10-26",
-          "days_dead": 401,
+          "days_dead": 402,
           "last_release": "14.2.35"
         },
         {
           "line": "13",
           "eol_since": "2024-12-21",
-          "days_dead": 710,
+          "days_dead": 711,
           "last_release": "13.5.11"
         }
       ]
@@ -329,37 +329,37 @@
         {
           "line": "8.0",
           "eol_since": "2026-07-31",
-          "days_dead": 123,
+          "days_dead": 124,
           "last_release": "8.0.16"
         },
         {
           "line": "7.3",
           "eol_since": "2026-01-31",
-          "days_dead": 304,
+          "days_dead": 305,
           "last_release": "7.3.11"
         },
         {
           "line": "7.2",
           "eol_since": "2025-07-31",
-          "days_dead": 488,
+          "days_dead": 489,
           "last_release": "7.2.9"
         },
         {
           "line": "7.1",
           "eol_since": "2025-01-31",
-          "days_dead": 669,
+          "days_dead": 670,
           "last_release": "7.1.11"
         },
         {
           "line": "7.0",
           "eol_since": "2024-07-31",
-          "days_dead": 853,
+          "days_dead": 854,
           "last_release": "7.0.10"
         },
         {
           "line": "6.3",
           "eol_since": "2024-01-31",
-          "days_dead": 1035,
+          "days_dead": 1036,
           "last_release": "6.3.12"
         }
       ]
@@ -379,37 +379,87 @@
         {
           "line": "8.0",
           "eol_since": "2026-07-31",
-          "days_dead": 123,
+          "days_dead": 124,
           "last_release": "8.0.16"
         },
         {
           "line": "7.3",
           "eol_since": "2026-01-31",
-          "days_dead": 304,
+          "days_dead": 305,
           "last_release": "7.3.11"
         },
         {
           "line": "7.2",
           "eol_since": "2025-07-31",
-          "days_dead": 488,
+          "days_dead": 489,
           "last_release": "7.2.9"
         },
         {
           "line": "7.1",
           "eol_since": "2025-01-31",
-          "days_dead": 669,
+          "days_dead": 670,
           "last_release": "7.1.11"
         },
         {
           "line": "7.0",
           "eol_since": "2024-07-31",
-          "days_dead": 853,
+          "days_dead": 854,
           "last_release": "7.0.10"
         },
         {
           "line": "6.3",
           "eol_since": "2024-01-31",
-          "days_dead": 1035,
+          "days_dead": 1036,
+          "last_release": "6.3.12"
+        }
+      ]
+    },
+    {
+      "ghsa": "GHSA-wgw5-9p87-vhvp",
+      "cve": null,
+      "severity": "high",
+      "published": "2026-11-04",
+      "summary": "Duplicate Advisory: ScopingHttpClient Sends the Credentials of Its Default Scope to Other Origins Through Network-Path R",
+      "product": "Symfony",
+      "package": "symfony/symfony",
+      "ecosystem": "composer",
+      "range": ">= 6.0.0, < 6.4.50",
+      "patched_in": "6.4.50",
+      "lines": [
+        {
+          "line": "8.0",
+          "eol_since": "2026-07-31",
+          "days_dead": 124,
+          "last_release": "8.0.16"
+        },
+        {
+          "line": "7.3",
+          "eol_since": "2026-01-31",
+          "days_dead": 305,
+          "last_release": "7.3.11"
+        },
+        {
+          "line": "7.2",
+          "eol_since": "2025-07-31",
+          "days_dead": 489,
+          "last_release": "7.2.9"
+        },
+        {
+          "line": "7.1",
+          "eol_since": "2025-01-31",
+          "days_dead": 670,
+          "last_release": "7.1.11"
+        },
+        {
+          "line": "7.0",
+          "eol_since": "2024-07-31",
+          "days_dead": 854,
+          "last_release": "7.0.10"
+        },
+        {
+          "line": "6.3",
+          "eol_since": "2024-01-31",
+          "days_dead": 1036,
           "last_release": "6.3.12"
         }
       ]
@@ -429,13 +479,13 @@
         {
           "line": "6.1",
           "eol_since": "2026-10-18",
-          "days_dead": 44,
+          "days_dead": 45,
           "last_release": "6.1.0"
         },
         {
           "line": "6.0",
           "eol_since": "2026-04-14",
-          "days_dead": 231,
+          "days_dead": 232,
           "last_release": "6.0.0"
         }
       ]
@@ -455,26 +505,176 @@
         {
           "line": "5.6",
           "eol_since": "2026-02-14",
-          "days_dead": 290,
+          "days_dead": 291,
           "last_release": "5.6.11"
         },
         {
           "line": "5.5",
           "eol_since": "2025-08-14",
-          "days_dead": 474,
+          "days_dead": 475,
           "last_release": "5.5.16"
         },
         {
           "line": "5.4",
           "eol_since": "2025-02-14",
-          "days_dead": 655,
+          "days_dead": 656,
           "last_release": "5.4.14"
         },
         {
           "line": "5.2",
           "eol_since": "2024-02-14",
-          "days_dead": 1021,
+          "days_dead": 1022,
           "last_release": "5.2.10"
+        }
+      ]
+    },
+    {
+      "ghsa": "GHSA-5w3m-mfwg-9f8r",
+      "cve": "CVE-2026-118513",
+      "severity": "high",
+      "published": "2026-12-01",
+      "summary": "Symfony: X509Authenticator and X509AuthenticationListener Read Escaped RFC 2253 Commas and Bare Slashes Inside a DN Valu",
+      "product": "Symfony",
+      "package": "symfony/symfony",
+      "ecosystem": "composer",
+      "range": ">= 6.0.0, < 6.4.50",
+      "patched_in": "6.4.50",
+      "lines": [
+        {
+          "line": "8.0",
+          "eol_since": "2026-07-31",
+          "days_dead": 124,
+          "last_release": "8.0.16"
+        },
+        {
+          "line": "7.3",
+          "eol_since": "2026-01-31",
+          "days_dead": 305,
+          "last_release": "7.3.11"
+        },
+        {
+          "line": "7.2",
+          "eol_since": "2025-07-31",
+          "days_dead": 489,
+          "last_release": "7.2.9"
+        },
+        {
+          "line": "7.1",
+          "eol_since": "2025-01-31",
+          "days_dead": 670,
+          "last_release": "7.1.11"
+        },
+        {
+          "line": "7.0",
+          "eol_since": "2024-07-31",
+          "days_dead": 854,
+          "last_release": "7.0.10"
+        },
+        {
+          "line": "6.3",
+          "eol_since": "2024-01-31",
+          "days_dead": 1036,
+          "last_release": "6.3.12"
+        }
+      ]
+    },
+    {
+      "ghsa": "GHSA-gq53-v8w2-gjhj",
+      "cve": "CVE-2026-121971",
+      "severity": "high",
+      "published": "2026-12-01",
+      "summary": "Symfony: ScopingHttpClient Sends the Credentials of Its Default Scope to Other Origins Through Network-Path References",
+      "product": "Symfony",
+      "package": "symfony/symfony",
+      "ecosystem": "composer",
+      "range": ">= 6.0.0, < 6.4.50",
+      "patched_in": "6.4.50",
+      "lines": [
+        {
+          "line": "8.0",
+          "eol_since": "2026-07-31",
+          "days_dead": 124,
+          "last_release": "8.0.16"
+        },
+        {
+          "line": "7.3",
+          "eol_since": "2026-01-31",
+          "days_dead": 305,
+          "last_release": "7.3.11"
+        },
+        {
+          "line": "7.2",
+          "eol_since": "2025-07-31",
+          "days_dead": 489,
+          "last_release": "7.2.9"
+        },
+        {
+          "line": "7.1",
+          "eol_since": "2025-01-31",
+          "days_dead": 670,
+          "last_release": "7.1.11"
+        },
+        {
+          "line": "7.0",
+          "eol_since": "2024-07-31",
+          "days_dead": 854,
+          "last_release": "7.0.10"
+        },
+        {
+          "line": "6.3",
+          "eol_since": "2024-01-31",
+          "days_dead": 1036,
+          "last_release": "6.3.12"
+        }
+      ]
+    },
+    {
+      "ghsa": "GHSA-h38r-xrmh-cwhr",
+      "cve": "CVE-2026-118515",
+      "severity": "high",
+      "published": "2026-12-01",
+      "summary": "Symfony: The Serializer Builds UploadedFile Objects From Request Data, Letting a Client Point an Upload at Any Server Fi",
+      "product": "Symfony",
+      "package": "symfony/symfony",
+      "ecosystem": "composer",
+      "range": ">= 6.0.0, < 6.4.50",
+      "patched_in": "6.4.50",
+      "lines": [
+        {
+          "line": "8.0",
+          "eol_since": "2026-07-31",
+          "days_dead": 124,
+          "last_release": "8.0.16"
+        },
+        {
+          "line": "7.3",
+          "eol_since": "2026-01-31",
+          "days_dead": 305,
+          "last_release": "7.3.11"
+        },
+        {
+          "line": "7.2",
+          "eol_since": "2025-07-31",
+          "days_dead": 489,
+          "last_release": "7.2.9"
+        },
+        {
+          "line": "7.1",
+          "eol_since": "2025-01-31",
+          "days_dead": 670,
+          "last_release": "7.1.11"
+        },
+        {
+          "line": "7.0",
+          "eol_since": "2024-07-31",
+          "days_dead": 854,
+          "last_release": "7.0.10"
+        },
+        {
+          "line": "6.3",
+          "eol_since": "2024-01-31",
+          "days_dead": 1036,
+          "last_release": "6.3.12"
         }
       ]
     }
