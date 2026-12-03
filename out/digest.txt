@@ -1,4 +1,4 @@
-EOL Watch, 2026-12-02 07:11 UTC
+EOL Watch, 2026-12-03 07:12 UTC
 ==================================================
 
 [CRITICAL] Next.js 14, 13
@@ -76,6 +76,10 @@ EOL Watch, 2026-12-02 07:11 UTC
 [HIGH] Symfony 8.0, 7.3, 7.2, 7.1, 7.0, 6.3
   Symfony: The Serializer Builds UploadedFile Objects From Request Data, Letting a Client Point an Upload at Any Server Fi
   CVE-2026-118515  range >= 6.0.0, < 6.4.50  fixed in 6.4.50
+
+[HIGH] Laravel 11, 10, 9
+  Laravel: Denial of service via crafted JSON request body
+  CVE-2026-142612  range < 12.74.0  fixed in 12.74.0
 
 Candidates, not confirmed exposures.
 https://fstivicic.github.io/eol-watch/
