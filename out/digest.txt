@@ -1,4 +1,4 @@
-EOL Watch, 2026-12-03 07:12 UTC
+EOL Watch, 2026-12-04 07:05 UTC
 ==================================================
 
 [CRITICAL] Next.js 14, 13
@@ -80,6 +80,10 @@ EOL Watch, 2026-12-03 07:12 UTC
 [HIGH] Laravel 11, 10, 9
   Laravel: Denial of service via crafted JSON request body
   CVE-2026-142612  range < 12.74.0  fixed in 12.74.0
+
+[HIGH] Laravel 11, 10, 9
+  Laravel: Numeric validation can exhaust resources via extreme exponent input
+  CVE-2026-142610  range < 12.74.0  fixed in 12.74.0
 
 Candidates, not confirmed exposures.
 https://fstivicic.github.io/eol-watch/
