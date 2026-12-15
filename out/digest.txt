@@ -1,4 +1,4 @@
-EOL Watch, 2026-12-14 07:16 UTC
+EOL Watch, 2026-12-15 07:06 UTC
 ==================================================
 
 [CRITICAL] Next.js 14, 13
@@ -16,10 +16,6 @@ EOL Watch, 2026-12-14 07:16 UTC
 [CRITICAL] Laravel 9
   Laravel TokenGuard authentication bypass through non-string API credentials
   CVE-2026-114509  range < 10.50.4  fixed in 10.50.4
-
-[HIGH] Laravel 11, 10, 9
-  Laravel Framework: CRLF injection in default email rule 
-  GHSA-5vg9-5847-vvmq  range < 12.60.0  fixed in 12.60.0
 
 [HIGH] Next.js 14
   Next.js: Server-Side Request Forgery in Server Actions on custom servers

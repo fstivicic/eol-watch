@@ -2,11 +2,11 @@
 
 Security advisories landing on end-of-life branches, where no fix is being shipped for the dead line.
 
-Updated automatically. Last run **2026-12-14 07:16 UTC**.
+Updated automatically. Last run **2026-12-15 07:06 UTC**.
 
 > **These are candidates, not confirmed exposures.** A version range is a statement about what a vendor reviewed, not about where a bug lives. Every entry here needs the actual fix read and the vulnerable construct located in the dead branch before it means anything. See [the cookbook](COOKBOOK.md) for how that is done, and [calibration](CALIBRATION.md) for how often this tool is wrong.
 
-**20 advisories** currently land on dead branches. 4 critical, 16 high.
+**19 advisories** currently land on dead branches. 4 critical, 15 high.
 
 ---
 
@@ -26,8 +26,8 @@ Next.js: Unauthenticated Remote Code Execution in Image Optimization API when AV
 
 Dead branches in range:
 
-- **14** &mdash; EOL since 2025-10-26 (414 days), last release `14.2.35`
-- **13** &mdash; EOL since 2024-12-21 (723 days), last release `13.5.11`
+- **14** &mdash; EOL since 2025-10-26 (415 days), last release `14.2.35`
+- **13** &mdash; EOL since 2024-12-21 (724 days), last release `13.5.11`
 
 ---
 
@@ -47,8 +47,8 @@ Next.js: Unauthenticated Remote Code Execution on windows-hosted servers
 
 Dead branches in range:
 
-- **14** &mdash; EOL since 2025-10-26 (414 days), last release `14.2.35`
-- **13** &mdash; EOL since 2024-12-21 (723 days), last release `13.5.11`
+- **14** &mdash; EOL since 2025-10-26 (415 days), last release `14.2.35`
+- **13** &mdash; EOL since 2024-12-21 (724 days), last release `13.5.11`
 
 ---
 
@@ -68,8 +68,8 @@ Next.js: Unauthenticated Remote Code Execution in Image Optimization API when SV
 
 Dead branches in range:
 
-- **14** &mdash; EOL since 2025-10-26 (414 days), last release `14.2.35`
-- **13** &mdash; EOL since 2024-12-21 (723 days), last release `13.5.11`
+- **14** &mdash; EOL since 2025-10-26 (415 days), last release `14.2.35`
+- **13** &mdash; EOL since 2024-12-21 (724 days), last release `13.5.11`
 
 ---
 
@@ -89,29 +89,7 @@ Laravel TokenGuard authentication bypass through non-string API credentials
 
 Dead branches in range:
 
-- **9** &mdash; EOL since 2024-02-06 (1042 days), last release `9.52.24`
-
----
-
-### Laravel 11, 10, 9
-
-**HIGH** &middot; GHSA-5vg9-5847-vvmq
-
-Laravel Framework: CRLF injection in default email rule 
-
-| | |
-|---|---|
-| Advisory | [GHSA-5vg9-5847-vvmq](https://github.com/advisories/GHSA-5vg9-5847-vvmq) |
-| Published | 2026-06-17 |
-| Affected range | `< 12.60.0` |
-| Fixed in | `12.60.0` |
-| Package | `laravel/framework` (composer) |
-
-Dead branches in range:
-
-- **11** &mdash; EOL since 2026-03-12 (277 days), last release `11.57.2`
-- **10** &mdash; EOL since 2025-02-04 (678 days), last release `10.50.5`
-- **9** &mdash; EOL since 2024-02-06 (1042 days), last release `9.52.24`
+- **9** &mdash; EOL since 2024-02-06 (1043 days), last release `9.52.24`
 
 ---
 
@@ -131,7 +109,7 @@ Next.js: Server-Side Request Forgery in Server Actions on custom servers
 
 Dead branches in range:
 
-- **14** &mdash; EOL since 2025-10-26 (414 days), last release `14.2.35`
+- **14** &mdash; EOL since 2025-10-26 (415 days), last release `14.2.35`
 
 ---
 
@@ -151,8 +129,8 @@ Next.js: Server-Side Request Forgery in rewrites via attacker-controlled destina
 
 Dead branches in range:
 
-- **14** &mdash; EOL since 2025-10-26 (414 days), last release `14.2.35`
-- **13** &mdash; EOL since 2024-12-21 (723 days), last release `13.5.11`
+- **14** &mdash; EOL since 2025-10-26 (415 days), last release `14.2.35`
+- **13** &mdash; EOL since 2024-12-21 (724 days), last release `13.5.11`
 
 ---
 
@@ -172,8 +150,8 @@ Next.js: Denial of Service in App Router using Server Actions
 
 Dead branches in range:
 
-- **14** &mdash; EOL since 2025-10-26 (414 days), last release `14.2.35`
-- **13** &mdash; EOL since 2024-12-21 (723 days), last release `13.5.11`
+- **14** &mdash; EOL since 2025-10-26 (415 days), last release `14.2.35`
+- **13** &mdash; EOL since 2024-12-21 (724 days), last release `13.5.11`
 
 ---
 
@@ -193,10 +171,10 @@ Django GeoDjango spatial lookups allow file writes and outbound requests through
 
 Dead branches in range:
 
-- **4.2** &mdash; EOL since 2026-04-07 (251 days), last release `4.2.30`
-- **5.1** &mdash; EOL since 2025-12-03 (376 days), last release `5.1.15`
-- **5.0** &mdash; EOL since 2025-04-02 (621 days), last release `5.0.14`
-- **3.2** &mdash; EOL since 2024-04-01 (987 days), last release `3.2.25`
+- **4.2** &mdash; EOL since 2026-04-07 (252 days), last release `4.2.30`
+- **5.1** &mdash; EOL since 2025-12-03 (377 days), last release `5.1.15`
+- **5.0** &mdash; EOL since 2025-04-02 (622 days), last release `5.0.14`
+- **3.2** &mdash; EOL since 2024-04-01 (988 days), last release `3.2.25`
 
 ---
 
@@ -216,8 +194,8 @@ Next.js: Denial of Service in App Router using Server Actions
 
 Dead branches in range:
 
-- **14** &mdash; EOL since 2025-10-26 (414 days), last release `14.2.35`
-- **13** &mdash; EOL since 2024-12-21 (723 days), last release `13.5.11`
+- **14** &mdash; EOL since 2025-10-26 (415 days), last release `14.2.35`
+- **13** &mdash; EOL since 2024-12-21 (724 days), last release `13.5.11`
 
 ---
 
@@ -237,12 +215,12 @@ Symfony: Unbounded Recursion in the YAML Inline Lexer Lets a Single Document Cra
 
 Dead branches in range:
 
-- **8.0** &mdash; EOL since 2026-07-31 (136 days), last release `8.0.16`
-- **7.3** &mdash; EOL since 2026-01-31 (317 days), last release `7.3.11`
-- **7.2** &mdash; EOL since 2025-07-31 (501 days), last release `7.2.9`
-- **7.1** &mdash; EOL since 2025-01-31 (682 days), last release `7.1.11`
-- **7.0** &mdash; EOL since 2024-07-31 (866 days), last release `7.0.10`
-- **6.3** &mdash; EOL since 2024-01-31 (1048 days), last release `6.3.12`
+- **8.0** &mdash; EOL since 2026-07-31 (137 days), last release `8.0.16`
+- **7.3** &mdash; EOL since 2026-01-31 (318 days), last release `7.3.11`
+- **7.2** &mdash; EOL since 2025-07-31 (502 days), last release `7.2.9`
+- **7.1** &mdash; EOL since 2025-01-31 (683 days), last release `7.1.11`
+- **7.0** &mdash; EOL since 2024-07-31 (867 days), last release `7.0.10`
+- **6.3** &mdash; EOL since 2024-01-31 (1049 days), last release `6.3.12`
 
 ---
 
@@ -262,12 +240,12 @@ Symfony: ReDoS in HeaderUtils::split() Reachable Through the Cache-Control Reque
 
 Dead branches in range:
 
-- **8.0** &mdash; EOL since 2026-07-31 (136 days), last release `8.0.16`
-- **7.3** &mdash; EOL since 2026-01-31 (317 days), last release `7.3.11`
-- **7.2** &mdash; EOL since 2025-07-31 (501 days), last release `7.2.9`
-- **7.1** &mdash; EOL since 2025-01-31 (682 days), last release `7.1.11`
-- **7.0** &mdash; EOL since 2024-07-31 (866 days), last release `7.0.10`
-- **6.3** &mdash; EOL since 2024-01-31 (1048 days), last release `6.3.12`
+- **8.0** &mdash; EOL since 2026-07-31 (137 days), last release `8.0.16`
+- **7.3** &mdash; EOL since 2026-01-31 (318 days), last release `7.3.11`
+- **7.2** &mdash; EOL since 2025-07-31 (502 days), last release `7.2.9`
+- **7.1** &mdash; EOL since 2025-01-31 (683 days), last release `7.1.11`
+- **7.0** &mdash; EOL since 2024-07-31 (867 days), last release `7.0.10`
+- **6.3** &mdash; EOL since 2024-01-31 (1049 days), last release `6.3.12`
 
 ---
 
@@ -287,12 +265,12 @@ Duplicate Advisory: ScopingHttpClient Sends the Credentials of Its Default Scope
 
 Dead branches in range:
 
-- **8.0** &mdash; EOL since 2026-07-31 (136 days), last release `8.0.16`
-- **7.3** &mdash; EOL since 2026-01-31 (317 days), last release `7.3.11`
-- **7.2** &mdash; EOL since 2025-07-31 (501 days), last release `7.2.9`
-- **7.1** &mdash; EOL since 2025-01-31 (682 days), last release `7.1.11`
-- **7.0** &mdash; EOL since 2024-07-31 (866 days), last release `7.0.10`
-- **6.3** &mdash; EOL since 2024-01-31 (1048 days), last release `6.3.12`
+- **8.0** &mdash; EOL since 2026-07-31 (137 days), last release `8.0.16`
+- **7.3** &mdash; EOL since 2026-01-31 (318 days), last release `7.3.11`
+- **7.2** &mdash; EOL since 2025-07-31 (502 days), last release `7.2.9`
+- **7.1** &mdash; EOL since 2025-01-31 (683 days), last release `7.1.11`
+- **7.0** &mdash; EOL since 2024-07-31 (867 days), last release `7.0.10`
+- **6.3** &mdash; EOL since 2024-01-31 (1049 days), last release `6.3.12`
 
 ---
 
@@ -312,8 +290,8 @@ Silverstripe Framework: RCE via i18nTextCollectorTask writer parameter
 
 Dead branches in range:
 
-- **6.1** &mdash; EOL since 2026-10-18 (57 days), last release `6.1.0`
-- **6.0** &mdash; EOL since 2026-04-14 (244 days), last release `6.0.0`
+- **6.1** &mdash; EOL since 2026-10-18 (58 days), last release `6.1.0`
+- **6.0** &mdash; EOL since 2026-04-14 (245 days), last release `6.0.0`
 
 ---
 
@@ -333,10 +311,10 @@ contao/core-bundle: Non-admin users can self-grant permissions that implicitly m
 
 Dead branches in range:
 
-- **5.6** &mdash; EOL since 2026-02-14 (303 days), last release `5.6.11`
-- **5.5** &mdash; EOL since 2025-08-14 (487 days), last release `5.5.16`
-- **5.4** &mdash; EOL since 2025-02-14 (668 days), last release `5.4.14`
-- **5.2** &mdash; EOL since 2024-02-14 (1034 days), last release `5.2.10`
+- **5.6** &mdash; EOL since 2026-02-14 (304 days), last release `5.6.11`
+- **5.5** &mdash; EOL since 2025-08-14 (488 days), last release `5.5.16`
+- **5.4** &mdash; EOL since 2025-02-14 (669 days), last release `5.4.14`
+- **5.2** &mdash; EOL since 2024-02-14 (1035 days), last release `5.2.10`
 
 ---
 
@@ -356,12 +334,12 @@ Symfony: X509Authenticator and X509AuthenticationListener Read Escaped RFC 2253 
 
 Dead branches in range:
 
-- **8.0** &mdash; EOL since 2026-07-31 (136 days), last release `8.0.16`
-- **7.3** &mdash; EOL since 2026-01-31 (317 days), last release `7.3.11`
-- **7.2** &mdash; EOL since 2025-07-31 (501 days), last release `7.2.9`
-- **7.1** &mdash; EOL since 2025-01-31 (682 days), last release `7.1.11`
-- **7.0** &mdash; EOL since 2024-07-31 (866 days), last release `7.0.10`
-- **6.3** &mdash; EOL since 2024-01-31 (1048 days), last release `6.3.12`
+- **8.0** &mdash; EOL since 2026-07-31 (137 days), last release `8.0.16`
+- **7.3** &mdash; EOL since 2026-01-31 (318 days), last release `7.3.11`
+- **7.2** &mdash; EOL since 2025-07-31 (502 days), last release `7.2.9`
+- **7.1** &mdash; EOL since 2025-01-31 (683 days), last release `7.1.11`
+- **7.0** &mdash; EOL since 2024-07-31 (867 days), last release `7.0.10`
+- **6.3** &mdash; EOL since 2024-01-31 (1049 days), last release `6.3.12`
 
 ---
 
@@ -381,12 +359,12 @@ Symfony: ScopingHttpClient Sends the Credentials of Its Default Scope to Other O
 
 Dead branches in range:
 
-- **8.0** &mdash; EOL since 2026-07-31 (136 days), last release `8.0.16`
-- **7.3** &mdash; EOL since 2026-01-31 (317 days), last release `7.3.11`
-- **7.2** &mdash; EOL since 2025-07-31 (501 days), last release `7.2.9`
-- **7.1** &mdash; EOL since 2025-01-31 (682 days), last release `7.1.11`
-- **7.0** &mdash; EOL since 2024-07-31 (866 days), last release `7.0.10`
-- **6.3** &mdash; EOL since 2024-01-31 (1048 days), last release `6.3.12`
+- **8.0** &mdash; EOL since 2026-07-31 (137 days), last release `8.0.16`
+- **7.3** &mdash; EOL since 2026-01-31 (318 days), last release `7.3.11`
+- **7.2** &mdash; EOL since 2025-07-31 (502 days), last release `7.2.9`
+- **7.1** &mdash; EOL since 2025-01-31 (683 days), last release `7.1.11`
+- **7.0** &mdash; EOL since 2024-07-31 (867 days), last release `7.0.10`
+- **6.3** &mdash; EOL since 2024-01-31 (1049 days), last release `6.3.12`
 
 ---
 
@@ -406,12 +384,12 @@ Symfony: The Serializer Builds UploadedFile Objects From Request Data, Letting a
 
 Dead branches in range:
 
-- **8.0** &mdash; EOL since 2026-07-31 (136 days), last release `8.0.16`
-- **7.3** &mdash; EOL since 2026-01-31 (317 days), last release `7.3.11`
-- **7.2** &mdash; EOL since 2025-07-31 (501 days), last release `7.2.9`
-- **7.1** &mdash; EOL since 2025-01-31 (682 days), last release `7.1.11`
-- **7.0** &mdash; EOL since 2024-07-31 (866 days), last release `7.0.10`
-- **6.3** &mdash; EOL since 2024-01-31 (1048 days), last release `6.3.12`
+- **8.0** &mdash; EOL since 2026-07-31 (137 days), last release `8.0.16`
+- **7.3** &mdash; EOL since 2026-01-31 (318 days), last release `7.3.11`
+- **7.2** &mdash; EOL since 2025-07-31 (502 days), last release `7.2.9`
+- **7.1** &mdash; EOL since 2025-01-31 (683 days), last release `7.1.11`
+- **7.0** &mdash; EOL since 2024-07-31 (867 days), last release `7.0.10`
+- **6.3** &mdash; EOL since 2024-01-31 (1049 days), last release `6.3.12`
 
 ---
 
@@ -431,9 +409,9 @@ Laravel: Denial of service via crafted JSON request body
 
 Dead branches in range:
 
-- **11** &mdash; EOL since 2026-03-12 (277 days), last release `11.57.2`
-- **10** &mdash; EOL since 2025-02-04 (678 days), last release `10.50.5`
-- **9** &mdash; EOL since 2024-02-06 (1042 days), last release `9.52.24`
+- **11** &mdash; EOL since 2026-03-12 (278 days), last release `11.57.2`
+- **10** &mdash; EOL since 2025-02-04 (679 days), last release `10.50.5`
+- **9** &mdash; EOL since 2024-02-06 (1043 days), last release `9.52.24`
 
 ---
 
@@ -453,7 +431,7 @@ Laravel: Numeric validation can exhaust resources via extreme exponent input
 
 Dead branches in range:
 
-- **11** &mdash; EOL since 2026-03-12 (277 days), last release `11.57.2`
-- **10** &mdash; EOL since 2025-02-04 (678 days), last release `10.50.5`
-- **9** &mdash; EOL since 2024-02-06 (1042 days), last release `9.52.24`
+- **11** &mdash; EOL since 2026-03-12 (278 days), last release `11.57.2`
+- **10** &mdash; EOL since 2025-02-04 (679 days), last release `10.50.5`
+- **9** &mdash; EOL since 2024-02-06 (1043 days), last release `9.52.24`
 
