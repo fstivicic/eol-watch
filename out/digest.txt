@@ -1,4 +1,4 @@
-EOL Watch, 2026-12-15 07:06 UTC
+EOL Watch, 2026-12-16 07:05 UTC
 ==================================================
 
 [CRITICAL] Next.js 14, 13
@@ -16,6 +16,10 @@ EOL Watch, 2026-12-15 07:06 UTC
 [CRITICAL] Laravel 9
   Laravel TokenGuard authentication bypass through non-string API credentials
   CVE-2026-114509  range < 10.50.4  fixed in 10.50.4
+
+[CRITICAL] Drupal 10.5, 11.2, 10.4, 11.1, 10.3, 11.0, 7, 10.2, 10.1
+  Drupal Core allows Exploiting Incorrectly Configured Access Control Security Levels
+  CVE-2026-132165  range < 10.6.22  fixed in 10.6.22
 
 [HIGH] Next.js 14
   Next.js: Server-Side Request Forgery in Server Actions on custom servers
