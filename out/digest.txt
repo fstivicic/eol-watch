@@ -1,4 +1,4 @@
-EOL Watch, 2026-12-17 07:04 UTC
+EOL Watch, 2026-12-18 07:04 UTC
 ==================================================
 
 [CRITICAL] Next.js 14, 13
@@ -60,6 +60,10 @@ EOL Watch, 2026-12-17 07:04 UTC
 [HIGH] Contao 5.6, 5.5, 5.4, 5.2
   contao/core-bundle: Non-admin users can self-grant permissions that implicitly make them administrators
   CVE-2026-104883  range >= 5.0.0, < 5.3.50  fixed in 5.3.50
+
+[HIGH] Drupal 10.5, 11.2, 10.4, 11.1, 10.3, 11.0, 7, 10.2, 10.1
+  Drupal core allows site takeover via the installer in unusual or incomplete install states
+  CVE-2026-136716  range < 10.6.23  fixed in 10.6.23
 
 [HIGH] Symfony 8.0, 7.3, 7.2, 7.1, 7.0, 6.3
   Symfony: X509Authenticator and X509AuthenticationListener Read Escaped RFC 2253 Commas and Bare Slashes Inside a DN Valu
