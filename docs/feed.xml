@@ -3,7 +3,7 @@
 <title>EOL Watch</title>
 <link>https://fstivicic.github.io/eol-watch/</link>
 <description>Security advisories landing on end-of-life branches with no fix shipped for the dead line. Candidates, not confirmed exposures.</description>
-<lastBuildDate>Thu, 24 Dec 2026 07:04:47 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 07:06:04 +0000</lastBuildDate>
 <item>
 <title>CRITICAL: Next.js 14, 13</title>
 <link>https://github.com/advisories/GHSA-2xp9-vwfh-vxw4</link>
@@ -27,12 +27,6 @@
 <link>https://github.com/advisories/GHSA-f9x3-7vq9-cph6</link>
 <guid isPermaLink='false'>GHSA-f9x3-7vq9-cph6</guid>
 <description>Laravel TokenGuard authentication bypass through non-string API credentials Affected range &lt; 10.50.4, fixed in 10.50.4, nothing shipped for 9.</description>
-</item>
-<item>
-<title>CRITICAL: Drupal 10.5, 11.2, 10.4, 11.1, 10.3, 11.0, 7, 10.2, 10.1</title>
-<link>https://github.com/advisories/GHSA-rxxp-22w8-2353</link>
-<guid isPermaLink='false'>GHSA-rxxp-22w8-2353</guid>
-<description>Drupal Core allows Exploiting Incorrectly Configured Access Control Security Levels Affected range &lt; 10.6.22, fixed in 10.6.22, nothing shipped for 10.5, 11.2, 10.4, 11.1, 10.3, 11.0, 7, 10.2, 10.1.</description>
 </item>
 <item>
 <title>HIGH: Next.js 14</title>
@@ -93,12 +87,6 @@
 <link>https://github.com/advisories/GHSA-r9qp-pqx5-8369</link>
 <guid isPermaLink='false'>GHSA-r9qp-pqx5-8369</guid>
 <description>contao/core-bundle: Non-admin users can self-grant permissions that implicitly make them administrators Affected range &gt;= 5.0.0, &lt; 5.3.50, fixed in 5.3.50, nothing shipped for 5.6, 5.5, 5.4, 5.2.</description>
-</item>
-<item>
-<title>HIGH: Drupal 10.5, 11.2, 10.4, 11.1, 10.3, 11.0, 7, 10.2, 10.1</title>
-<link>https://github.com/advisories/GHSA-qqvx-wc6h-6prm</link>
-<guid isPermaLink='false'>GHSA-qqvx-wc6h-6prm</guid>
-<description>Drupal core allows site takeover via the installer in unusual or incomplete install states Affected range &lt; 10.6.23, fixed in 10.6.23, nothing shipped for 10.5, 11.2, 10.4, 11.1, 10.3, 11.0, 7, 10.2, 10.1.</description>
 </item>
 <item>
 <title>HIGH: Symfony 8.0, 7.3, 7.2, 7.1, 7.0, 6.3</title>
