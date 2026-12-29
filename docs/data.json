@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-28 07:05 UTC",
+  "generated": "2026-12-29 07:04 UTC",
   "source": "https://github.com/fstivicic/eol-watch",
   "note": "Candidates, not confirmed exposures. A version range is not proof that vulnerable code exists in an EOL branch. Each entry needs the fix read and the construct located before it can be called real.",
   "count": 21,
@@ -19,13 +19,13 @@
         {
           "line": "14",
           "eol_since": "2025-10-26",
-          "days_dead": 428,
+          "days_dead": 429,
           "last_release": "14.2.35"
         },
         {
           "line": "13",
           "eol_since": "2024-12-21",
-          "days_dead": 737,
+          "days_dead": 738,
           "last_release": "13.5.11"
         }
       ]
@@ -45,13 +45,13 @@
         {
           "line": "14",
           "eol_since": "2025-10-26",
-          "days_dead": 428,
+          "days_dead": 429,
           "last_release": "14.2.35"
         },
         {
           "line": "13",
           "eol_since": "2024-12-21",
-          "days_dead": 737,
+          "days_dead": 738,
           "last_release": "13.5.11"
         }
       ]
@@ -71,13 +71,13 @@
         {
           "line": "14",
           "eol_since": "2025-10-26",
-          "days_dead": 428,
+          "days_dead": 429,
           "last_release": "14.2.35"
         },
         {
           "line": "13",
           "eol_since": "2024-12-21",
-          "days_dead": 737,
+          "days_dead": 738,
           "last_release": "13.5.11"
         }
       ]
@@ -97,7 +97,7 @@
         {
           "line": "9",
           "eol_since": "2024-02-06",
-          "days_dead": 1056,
+          "days_dead": 1057,
           "last_release": "9.52.24"
         }
       ]
@@ -117,55 +117,55 @@
         {
           "line": "10.5",
           "eol_since": "2026-07-01",
-          "days_dead": 180,
+          "days_dead": 181,
           "last_release": "10.5.12"
         },
         {
           "line": "11.2",
           "eol_since": "2026-07-01",
-          "days_dead": 180,
+          "days_dead": 181,
           "last_release": "11.2.14"
         },
         {
           "line": "10.4",
           "eol_since": "2025-12-17",
-          "days_dead": 376,
+          "days_dead": 377,
           "last_release": "10.4.10"
         },
         {
           "line": "11.1",
           "eol_since": "2025-12-17",
-          "days_dead": 376,
+          "days_dead": 377,
           "last_release": "11.1.10"
         },
         {
           "line": "10.3",
           "eol_since": "2025-06-16",
-          "days_dead": 560,
+          "days_dead": 561,
           "last_release": "10.3.14"
         },
         {
           "line": "11.0",
           "eol_since": "2025-06-16",
-          "days_dead": 560,
+          "days_dead": 561,
           "last_release": "11.0.13"
         },
         {
           "line": "7",
           "eol_since": "2025-01-05",
-          "days_dead": 722,
+          "days_dead": 723,
           "last_release": "7.103"
         },
         {
           "line": "10.2",
           "eol_since": "2024-12-17",
-          "days_dead": 741,
+          "days_dead": 742,
           "last_release": "10.2.12"
         },
         {
           "line": "10.1",
           "eol_since": "2024-06-20",
-          "days_dead": 921,
+          "days_dead": 922,
           "last_release": "10.1.8"
         }
       ]
@@ -185,7 +185,7 @@
         {
           "line": "14",
           "eol_since": "2025-10-26",
-          "days_dead": 428,
+          "days_dead": 429,
           "last_release": "14.2.35"
         }
       ]
@@ -205,13 +205,13 @@
         {
           "line": "14",
           "eol_since": "2025-10-26",
-          "days_dead": 428,
+          "days_dead": 429,
           "last_release": "14.2.35"
         },
         {
           "line": "13",
           "eol_since": "2024-12-21",
-          "days_dead": 737,
+          "days_dead": 738,
           "last_release": "13.5.11"
         }
       ]
@@ -231,13 +231,13 @@
         {
           "line": "14",
           "eol_since": "2025-10-26",
-          "days_dead": 428,
+          "days_dead": 429,
           "last_release": "14.2.35"
         },
         {
           "line": "13",
           "eol_since": "2024-12-21",
-          "days_dead": 737,
+          "days_dead": 738,
           "last_release": "13.5.11"
         }
       ]
@@ -257,25 +257,25 @@
         {
           "line": "4.2",
           "eol_since": "2026-04-07",
-          "days_dead": 265,
+          "days_dead": 266,
           "last_release": "4.2.30"
         },
         {
           "line": "5.1",
           "eol_since": "2025-12-03",
-          "days_dead": 390,
+          "days_dead": 391,
           "last_release": "5.1.15"
         },
         {
           "line": "5.0",
           "eol_since": "2025-04-02",
-          "days_dead": 635,
+          "days_dead": 636,
           "last_release": "5.0.14"
         },
         {
           "line": "3.2",
           "eol_since": "2024-04-01",
-          "days_dead": 1001,
+          "days_dead": 1002,
           "last_release": "3.2.25"
         }
       ]
@@ -295,13 +295,13 @@
         {
           "line": "14",
           "eol_since": "2025-10-26",
-          "days_dead": 428,
+          "days_dead": 429,
           "last_release": "14.2.35"
         },
         {
           "line": "13",
           "eol_since": "2024-12-21",
-          "days_dead": 737,
+          "days_dead": 738,
           "last_release": "13.5.11"
         }
       ]
@@ -321,37 +321,37 @@
         {
           "line": "8.0",
           "eol_since": "2026-07-31",
-          "days_dead": 150,
+          "days_dead": 151,
           "last_release": "8.0.16"
         },
         {
           "line": "7.3",
           "eol_since": "2026-01-31",
-          "days_dead": 331,
+          "days_dead": 332,
           "last_release": "7.3.11"
         },
         {
           "line": "7.2",
           "eol_since": "2025-07-31",
-          "days_dead": 515,
+          "days_dead": 516,
           "last_release": "7.2.9"
         },
         {
           "line": "7.1",
           "eol_since": "2025-01-31",
-          "days_dead": 696,
+          "days_dead": 697,
           "last_release": "7.1.11"
         },
         {
           "line": "7.0",
           "eol_since": "2024-07-31",
-          "days_dead": 880,
+          "days_dead": 881,
           "last_release": "7.0.10"
         },
         {
           "line": "6.3",
           "eol_since": "2024-01-31",
-          "days_dead": 1062,
+          "days_dead": 1063,
           "last_release": "6.3.12"
         }
       ]
@@ -371,37 +371,37 @@
         {
           "line": "8.0",
           "eol_since": "2026-07-31",
-          "days_dead": 150,
+          "days_dead": 151,
           "last_release": "8.0.16"
         },
         {
           "line": "7.3",
           "eol_since": "2026-01-31",
-          "days_dead": 331,
+          "days_dead": 332,
           "last_release": "7.3.11"
         },
         {
           "line": "7.2",
           "eol_since": "2025-07-31",
-          "days_dead": 515,
+          "days_dead": 516,
           "last_release": "7.2.9"
         },
         {
           "line": "7.1",
           "eol_since": "2025-01-31",
-          "days_dead": 696,
+          "days_dead": 697,
           "last_release": "7.1.11"
         },
         {
           "line": "7.0",
           "eol_since": "2024-07-31",
-          "days_dead": 880,
+          "days_dead": 881,
           "last_release": "7.0.10"
         },
         {
           "line": "6.3",
           "eol_since": "2024-01-31",
-          "days_dead": 1062,
+          "days_dead": 1063,
           "last_release": "6.3.12"
         }
       ]
@@ -421,37 +421,37 @@
         {
           "line": "8.0",
           "eol_since": "2026-07-31",
-          "days_dead": 150,
+          "days_dead": 151,
           "last_release": "8.0.16"
         },
         {
           "line": "7.3",
           "eol_since": "2026-01-31",
-          "days_dead": 331,
+          "days_dead": 332,
           "last_release": "7.3.11"
         },
         {
           "line": "7.2",
           "eol_since": "2025-07-31",
-          "days_dead": 515,
+          "days_dead": 516,
           "last_release": "7.2.9"
         },
         {
           "line": "7.1",
           "eol_since": "2025-01-31",
-          "days_dead": 696,
+          "days_dead": 697,
           "last_release": "7.1.11"
         },
         {
           "line": "7.0",
           "eol_since": "2024-07-31",
-          "days_dead": 880,
+          "days_dead": 881,
           "last_release": "7.0.10"
         },
         {
           "line": "6.3",
           "eol_since": "2024-01-31",
-          "days_dead": 1062,
+          "days_dead": 1063,
           "last_release": "6.3.12"
         }
       ]
@@ -471,13 +471,13 @@
         {
           "line": "6.1",
           "eol_since": "2026-10-18",
-          "days_dead": 71,
+          "days_dead": 72,
           "last_release": "6.1.0"
         },
         {
           "line": "6.0",
           "eol_since": "2026-04-14",
-          "days_dead": 258,
+          "days_dead": 259,
           "last_release": "6.0.0"
         }
       ]
@@ -497,25 +497,25 @@
         {
           "line": "5.6",
           "eol_since": "2026-02-14",
-          "days_dead": 317,
+          "days_dead": 318,
           "last_release": "5.6.11"
         },
         {
           "line": "5.5",
           "eol_since": "2025-08-14",
-          "days_dead": 501,
+          "days_dead": 502,
           "last_release": "5.5.16"
         },
         {
           "line": "5.4",
           "eol_since": "2025-02-14",
-          "days_dead": 682,
+          "days_dead": 683,
           "last_release": "5.4.14"
         },
         {
           "line": "5.2",
           "eol_since": "2024-02-14",
-          "days_dead": 1048,
+          "days_dead": 1049,
           "last_release": "5.2.10"
         }
       ]
@@ -535,55 +535,55 @@
         {
           "line": "10.5",
           "eol_since": "2026-07-01",
-          "days_dead": 180,
+          "days_dead": 181,
           "last_release": "10.5.12"
         },
         {
           "line": "11.2",
           "eol_since": "2026-07-01",
-          "days_dead": 180,
+          "days_dead": 181,
           "last_release": "11.2.14"
         },
         {
           "line": "10.4",
           "eol_since": "2025-12-17",
-          "days_dead": 376,
+          "days_dead": 377,
           "last_release": "10.4.10"
         },
         {
           "line": "11.1",
           "eol_since": "2025-12-17",
-          "days_dead": 376,
+          "days_dead": 377,
           "last_release": "11.1.10"
         },
         {
           "line": "10.3",
           "eol_since": "2025-06-16",
-          "days_dead": 560,
+          "days_dead": 561,
           "last_release": "10.3.14"
         },
         {
           "line": "11.0",
           "eol_since": "2025-06-16",
-          "days_dead": 560,
+          "days_dead": 561,
           "last_release": "11.0.13"
         },
         {
           "line": "7",
           "eol_since": "2025-01-05",
-          "days_dead": 722,
+          "days_dead": 723,
           "last_release": "7.103"
         },
         {
           "line": "10.2",
           "eol_since": "2024-12-17",
-          "days_dead": 741,
+          "days_dead": 742,
           "last_release": "10.2.12"
         },
         {
           "line": "10.1",
           "eol_since": "2024-06-20",
-          "days_dead": 921,
+          "days_dead": 922,
           "last_release": "10.1.8"
         }
       ]
@@ -603,37 +603,37 @@
         {
           "line": "8.0",
           "eol_since": "2026-07-31",
-          "days_dead": 150,
+          "days_dead": 151,
           "last_release": "8.0.16"
         },
         {
           "line": "7.3",
           "eol_since": "2026-01-31",
-          "days_dead": 331,
+          "days_dead": 332,
           "last_release": "7.3.11"
         },
         {
           "line": "7.2",
           "eol_since": "2025-07-31",
-          "days_dead": 515,
+          "days_dead": 516,
           "last_release": "7.2.9"
         },
         {
           "line": "7.1",
           "eol_since": "2025-01-31",
-          "days_dead": 696,
+          "days_dead": 697,
           "last_release": "7.1.11"
         },
         {
           "line": "7.0",
           "eol_since": "2024-07-31",
-          "days_dead": 880,
+          "days_dead": 881,
           "last_release": "7.0.10"
         },
         {
           "line": "6.3",
           "eol_since": "2024-01-31",
-          "days_dead": 1062,
+          "days_dead": 1063,
           "last_release": "6.3.12"
         }
       ]
@@ -653,37 +653,37 @@
         {
           "line": "8.0",
           "eol_since": "2026-07-31",
-          "days_dead": 150,
+          "days_dead": 151,
           "last_release": "8.0.16"
         },
         {
           "line": "7.3",
           "eol_since": "2026-01-31",
-          "days_dead": 331,
+          "days_dead": 332,
           "last_release": "7.3.11"
         },
         {
           "line": "7.2",
           "eol_since": "2025-07-31",
-          "days_dead": 515,
+          "days_dead": 516,
           "last_release": "7.2.9"
         },
         {
           "line": "7.1",
           "eol_since": "2025-01-31",
-          "days_dead": 696,
+          "days_dead": 697,
           "last_release": "7.1.11"
         },
         {
           "line": "7.0",
           "eol_since": "2024-07-31",
-          "days_dead": 880,
+          "days_dead": 881,
           "last_release": "7.0.10"
         },
         {
           "line": "6.3",
           "eol_since": "2024-01-31",
-          "days_dead": 1062,
+          "days_dead": 1063,
           "last_release": "6.3.12"
         }
       ]
@@ -703,37 +703,37 @@
         {
           "line": "8.0",
           "eol_since": "2026-07-31",
-          "days_dead": 150,
+          "days_dead": 151,
           "last_release": "8.0.16"
         },
         {
           "line": "7.3",
           "eol_since": "2026-01-31",
-          "days_dead": 331,
+          "days_dead": 332,
           "last_release": "7.3.11"
         },
         {
           "line": "7.2",
           "eol_since": "2025-07-31",
-          "days_dead": 515,
+          "days_dead": 516,
           "last_release": "7.2.9"
         },
         {
           "line": "7.1",
           "eol_since": "2025-01-31",
-          "days_dead": 696,
+          "days_dead": 697,
           "last_release": "7.1.11"
         },
         {
           "line": "7.0",
           "eol_since": "2024-07-31",
-          "days_dead": 880,
+          "days_dead": 881,
           "last_release": "7.0.10"
         },
         {
           "line": "6.3",
           "eol_since": "2024-01-31",
-          "days_dead": 1062,
+          "days_dead": 1063,
           "last_release": "6.3.12"
         }
       ]
@@ -753,19 +753,19 @@
         {
           "line": "11",
           "eol_since": "2026-03-12",
-          "days_dead": 291,
+          "days_dead": 292,
           "last_release": "11.57.2"
         },
         {
           "line": "10",
           "eol_since": "2025-02-04",
-          "days_dead": 692,
+          "days_dead": 693,
           "last_release": "10.50.5"
         },
         {
           "line": "9",
           "eol_since": "2024-02-06",
-          "days_dead": 1056,
+          "days_dead": 1057,
           "last_release": "9.52.24"
         }
       ]
@@ -785,19 +785,19 @@
         {
           "line": "11",
           "eol_since": "2026-03-12",
-          "days_dead": 291,
+          "days_dead": 292,
           "last_release": "11.57.2"
         },
         {
           "line": "10",
           "eol_since": "2025-02-04",
-          "days_dead": 692,
+          "days_dead": 693,
           "last_release": "10.50.5"
         },
         {
           "line": "9",
           "eol_since": "2024-02-06",
-          "days_dead": 1056,
+          "days_dead": 1057,
           "last_release": "9.52.24"
         }
       ]
